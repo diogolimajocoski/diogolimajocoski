@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 84" width="920" height="84" role="img" aria-label="Contato">
+  <!-- GitHub -->
+  <g transform="translate(95, 14)">
+    <rect x="0" y="0" width="224" height="54" rx="12" fill="#12101c" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="112" cy="27" r="11" fill="none" stroke="#c084fc" stroke-width="2.2"/>
+    <circle cx="112" cy="27" r="4" fill="#e9d5ff">
+      <animate attributeName="r" values="2.8;4.8;2.8" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- LinkedIn -->
+  <g transform="translate(348, 14)">
+    <rect x="0" y="0" width="224" height="54" rx="12" fill="#12101c" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="100" y="16" width="24" height="22" rx="5" fill="none" stroke="#c084fc" stroke-width="2.2"/>
+    <line x1="107" y1="23" x2="107" y2="32" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="114" y1="26" x2="114" y2="32" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="114" y1="26" x2="118" y2="26" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="118" y1="26" x2="118" y2="32" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- E-mail -->
+  <g transform="translate(601, 14)">
+    <rect x="0" y="0" width="224" height="54" rx="12" fill="#12101c" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="99" y="18" width="26" height="18" rx="4" fill="none" stroke="#c084fc" stroke-width="2.2"/>
+    <polyline points="100,19 112,28 124,19" fill="none" stroke="#e9d5ff" stroke-width="2"/>
+  </g>
+</svg>
