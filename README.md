@@ -1,35 +1,31 @@
 <div align="center">
 
-  <img src="assets/banner.svg" alt="Hello, World" width="100%" />
+<img src="./assets/hero.svg" alt="Hello, World" width="100%" />
 
-  <p>
-    Estudante de <strong>Matemática Aplicada e Computacional</strong> na <strong>UNICENTRO</strong> (Guarapuava, PR), atuando em pesquisa no <strong>PipeLab</strong> (IA aplicada a diagnóstico clínico) com base em <strong>C++</strong> e apoio de <strong>Python</strong> e <strong>R</strong> em projetos e análises. Foco em construir do zero, entender a matemática por trás e manter código limpo.
-  </p>
+</div>
 
-  <br>
+<br />
 
-  <h3>Stack</h3>
+<div align="center">
 
-  <p>
-    <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" height="42" /></a>
-    <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" height="42" /></a>
-    <a href="https://www.r-project.org/"><img src="https://skillicons.dev/icons?i=r&theme=dark" alt="R" height="42" /></a>
-    <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" height="42" /></a>
-    <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" height="42" /></a>
-  </p>
+### `Hello, World`
 
-  <br>
+`C++` · `Python` · `R` · `Linux` · `Git` · `Math`
 
-  <h3>Contato</h3>
+<img src="./assets/languages.svg" alt="C++, Python, R, Linux, Git e Math" width="100%" />
 
-  <p>
-    <a href="https://linkedin.com/in/seu-usuario" aria-label="LinkedIn">
-      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" height="38" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="mailto:seu.email@exemplo.com" aria-label="E-mail">
-      <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="E-mail" height="38" />
-    </a>
-  </p>
+</div>
+
+<br />
+
+<div align="center">
+
+### `Contato`
+
+<a href="https://github.com/seu-usuario"><img src="./assets/contact.svg" alt="GitHub, LinkedIn e E-mail" width="100%" /></a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-12101c?style=for-the-badge&logo=github&logoColor=c084fc)](https://github.com/seu-usuario)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-12101c?style=for-the-badge&logo=linkedin&logoColor=c084fc)](https://www.linkedin.com)
+[![E-mail](https://img.shields.io/badge/E--mail-12101c?style=for-the-badge&logo=maildotru&logoColor=c084fc)](mailto:seu-email@exemplo.com)
 
 </div>
